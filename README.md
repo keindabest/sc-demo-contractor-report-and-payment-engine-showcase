@@ -114,6 +114,8 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE).
 
 ## Author
 
-Daniel Kein
+Daniel Kein, General Counsel, founder of [Sanscript](https://sanscri.pt/), a legal solutions bureau.
 
-https://www.linkedin.com/in/daniel-kein/
+- How it works, in plain words: [From Jira hours to contractor payout documents](https://sanscri.pt/jira-contractor-payouts) on sanscri.pt.
+- Similar builds: [legal engineering and document automation](https://sanscri.pt/legal-engineering)
+- LinkedIn: https://www.linkedin.com/in/daniel-kein/
